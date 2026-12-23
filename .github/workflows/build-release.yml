@@ -17,7 +17,7 @@ env:
   RELEASE_BUNDLE_NAME: material-office-release-${{ github.run_id }}-${{ github.run_attempt }}
   LIBREOFFICE_VERSION: "26.2.5"
   LIBREOFFICE_MSI_NAME: LibreOffice_26.2.5_Win_x86-64.msi
-  LIBREOFFICE_MSI_URL: https://download.documentfoundation.org/libreoffice/stable/26.2.5/win/x86_64/LibreOffice_26.2.5_Win_x86-64.msi
+  LIBREOFFICE_MSI_URL: https://downloadarchive.documentfoundation.org/libreoffice/old/26.2.5/win/x86_64/LibreOffice_26.2.5_Win_x86-64.msi
   LIBREOFFICE_MSI_SHA256: f15ba07bfcb0186986cf3171063506f5d207c11f8cc051ba0d135209e9e915f9
 
 jobs:
