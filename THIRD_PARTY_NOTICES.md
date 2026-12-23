@@ -4,11 +4,11 @@ This notice applies to the Material Office `0.1.0` Windows release. Material Off
 
 ## Electron and Chromium
 
-Material Office packages Electron `43.2.0`, whose official release identifies Chromium `150.0.7871.129`, Node.js `24.18.0`, and V8 `15.0.1240245`.
+Material Office packages Electron `43.10.1`, whose official release identifies Chromium `150.0.7871.250`, Node.js `24.24.0`, and V8 `15.0.245.31`.
 
 - Project: Electron
-- Source: <https://github.com/electron/electron/tree/v43.2.0>
-- Release/runtime versions: <https://releases.electronjs.org/release/v43.2.0>
+- Source: <https://github.com/electron/electron/tree/v43.10.1>
+- Release/runtime versions: <https://releases.electronjs.org/release/v43.10.1>
 - License: MIT
 - Copyright: Electron contributors
 
