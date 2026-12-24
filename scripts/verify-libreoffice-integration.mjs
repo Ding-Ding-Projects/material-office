@@ -10,7 +10,7 @@ if (process.platform !== 'win32') {
   throw new Error('The genuine LibreOffice integration verification runs only on Windows.');
 }
 
-const expectedVersion = process.env.LIBREOFFICE_VERSION ?? '26.2.5';
+const expectedVersion = process.env.LIBREOFFICE_VERSION ?? '26.8.3';
 const soffice = path.resolve(
   process.argv[2]
     ?? process.env.MATERIAL_OFFICE_SOFFICE

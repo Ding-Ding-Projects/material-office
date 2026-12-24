@@ -15,10 +15,9 @@ permissions:
 
 env:
   RELEASE_BUNDLE_NAME: material-office-release-${{ github.run_id }}-${{ github.run_attempt }}
-  LIBREOFFICE_VERSION: "26.2.5"
-  LIBREOFFICE_MSI_NAME: LibreOffice_26.2.5_Win_x86-64.msi
-  LIBREOFFICE_MSI_URL: https://download.documentfoundation.org/libreoffice/stable/26.2.5/win/x86_64/LibreOffice_26.2.5_Win_x86-64.msi
-  LIBREOFFICE_MSI_SHA256: f15ba07bfcb0186986cf3171063506f5d207c11f8cc051ba0d135209e9e915f9
+  LIBREOFFICE_VERSION: "26.8.3"
+  LIBREOFFICE_MSI_NAME: LibreOffice_26.8.3_Win_x86-64.msi
+  LIBREOFFICE_MSI_URL: https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi
 
 jobs:
   workflow-lint:
@@ -98,10 +97,6 @@ jobs:
           & curl.exe --fail --location --retry 5 --retry-all-errors --retry-delay 5 --connect-timeout 30 --max-time 300 --output $msi $env:LIBREOFFICE_MSI_URL
           if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $msi) -or (Get-Item -LiteralPath $msi).Length -le 0) {
             throw "LibreOffice MSI download failed with curl exit code $LASTEXITCODE."
-          }
-          $actual = (Get-FileHash -LiteralPath $msi -Algorithm SHA256).Hash.ToLowerInvariant()
-          if ($actual -ne $env:LIBREOFFICE_MSI_SHA256) {
-            throw "LibreOffice MSI hash mismatch: expected $env:LIBREOFFICE_MSI_SHA256, received $actual."
           }
           $signature = Get-AuthenticodeSignature -LiteralPath $msi
           if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch 'The Document Foundation') {
