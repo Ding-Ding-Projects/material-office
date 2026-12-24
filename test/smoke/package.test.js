@@ -13,7 +13,7 @@ test('desktop package pins the Windows Electron toolchain and secure entry files
   assert.equal(manifest.license, 'MIT');
   assert.equal(manifest.author, 'Ding-Ding Projects');
   assert.equal(manifest.repository.url, 'git+https://github.com/Ding-Ding-Projects/material-office.git');
-  assert.equal(manifest.devDependencies.electron, '43.2.0');
+  assert.equal(manifest.devDependencies.electron, '43.10.1');
   assert.equal(manifest.devDependencies['electron-builder'], '26.15.3');
   assert.equal(manifest.devDependencies['@electron/fuses'], '2.1.3');
   assert.equal(manifest.dependencies, undefined);
